@@ -1,0 +1,11 @@
+/* Use a nice light theme from Prism */
+@import "prismjs/themes/prism.css";
+
+/* Optional: tweak font & spacing for code */
+pre[class*="language-"] {
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+  background: #f8f9fa;
+  padding: 1rem;
+  font-size: 0.875rem;
+}

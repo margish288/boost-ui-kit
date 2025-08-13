@@ -1,0 +1,13 @@
+/* Code block container */
+pre {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Remove background if `keepBackground: false` */
+[data-rehype-pretty-code-figure] code {
+  background: none !important;
+}

@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import { Theme, defaultTheme } from "@bootstrap-ui/core";
 import clsx from "classnames";
@@ -6,7 +8,7 @@ export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: keyof Theme["colors"];
   theme?: Theme;
-  size?: "sm" | "lg";
+  size?: "sm" | "md" | "lg";
   rounded?: boolean;
 }
 
